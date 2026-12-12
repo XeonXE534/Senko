@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://d05iac0bjjijy"]
 
 [ext_resource type="PackedScene" uid="uid://jws6me6ppfnr" path="res://scenes/player/player.tscn" id="1_4kwad"]
+[ext_resource type="PackedScene" uid="uid://bxloc4lefcb21" path="res://scenes/tracks/checkpoints.tscn" id="3_6436y"]
 [ext_resource type="PackedScene" uid="uid://8hfbwogns7y5" path="res://scenes/test_scenes/testpart1.tscn" id="3_igh58"]
+[ext_resource type="PackedScene" uid="uid://mktiv57hqt78" path="res://scenes/tracks/booster.tscn" id="4_6436y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6436y"]
 size = Vector2(241.5, 272)
@@ -14,6 +16,9 @@ offset_top = -3708.0
 offset_right = 6353.0
 offset_bottom = 3511.0
 color = Color(0, 0, 0, 1)
+
+[node name="Checkpoints" parent="." unique_id=37354202 instance=ExtResource("3_6436y")]
+position = Vector2(370, -228.00002)
 
 [node name="Packet" parent="." unique_id=611502192 instance=ExtResource("1_4kwad")]
 position = Vector2(766, -221)
@@ -34,3 +39,6 @@ position = Vector2(-1378, -607)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1229341825]
 position = Vector2(1455, 1152)
 shape = SubResource("RectangleShape2D_6436y")
+
+[node name="booster" parent="." unique_id=217253513 instance=ExtResource("4_6436y")]
+position = Vector2(339, 24)

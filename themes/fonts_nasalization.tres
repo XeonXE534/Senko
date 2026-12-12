@@ -4,3 +4,5 @@
 
 [resource]
 default_font = ExtResource("1_4osh0")
+Label/fonts/font = ExtResource("1_4osh0")
+RichTextLabel/colors/table_border = Color(0, 0, 0, 1)

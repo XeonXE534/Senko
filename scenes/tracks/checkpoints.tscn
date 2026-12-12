@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://bxloc4lefcb21"]
+
+[ext_resource type="Script" uid="uid://bxvtiu6ft075l" path="res://scripts/tracks/checkpoints.gd" id="1_neds0"]
+[ext_resource type="Texture2D" uid="uid://rnwoi7mj2xvy" path="res://resources/sprites/track/checkpointv2B.png" id="1_ylvrl"]
+[ext_resource type="Texture2D" uid="uid://biexg7bp8t8qa" path="res://resources/sprites/track/checkpointv2.png" id="2_ylvrl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b24w8"]
+size = Vector2(130, 31.999994)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ylvrl"]
+size = Vector2(9.673187, 36.601303)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ewyd8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ylvrl")
+}],
+"loop": 1,
+"name": &"claimed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ylvrl")
+}],
+"loop": 1,
+"name": &"unclaimed",
+"speed": 5.0
+}]
+
+[node name="Checkpoints" type="Node2D" unique_id=1531935626]
+texture_filter = 2
+rotation = -1.5707964
+scale = Vector2(0.9, 0.9)
+script = ExtResource("1_neds0")
+
+[node name="CheckpointArea" type="Area2D" parent="." unique_id=808967451]
+collision_layer = 9
+collision_mask = 9
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CheckpointArea" unique_id=1732058757]
+shape = SubResource("RectangleShape2D_b24w8")
+
+[node name="BorderCol" type="StaticBody2D" parent="." unique_id=1853135076]
+collision_layer = 4607
+collision_mask = 4607
+
+[node name="BorderL" type="CollisionShape2D" parent="BorderCol" unique_id=688147925]
+position = Vector2(70.71896, 0.5228821)
+scale = Vector2(1.0000004, 1.0000004)
+shape = SubResource("RectangleShape2D_ylvrl")
+
+[node name="BorderR" type="CollisionShape2D" parent="BorderCol" unique_id=1606602772]
+position = Vector2(-71.76471, -3.4570694e-06)
+scale = Vector2(1.0000001, 1.0000001)
+shape = SubResource("RectangleShape2D_ylvrl")
+
+[node name="Animation" type="AnimatedSprite2D" parent="." unique_id=2516152]
+texture_filter = 2
+position = Vector2(8.97576e-06, 3.923429e-13)
+rotation = -1.5707964
+scale = Vector2(0.18037276, 0.18037273)
+sprite_frames = SubResource("SpriteFrames_ewyd8")
+animation = &"claimed"
+flip_v = true
+
+[connection signal="body_entered" from="CheckpointArea" to="." method="_checkpointReached"]

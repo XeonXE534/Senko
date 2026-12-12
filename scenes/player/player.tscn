@@ -43,10 +43,8 @@ zoom = Vector2(2, 2)
 position_smoothing_enabled = true
 
 [node name="Animation" type="AnimatedSprite2D" parent="." unique_id=2118982184]
-self_modulate = Color(1.1071743, 1.1071743, 1.1071743, 1)
 texture_filter = 2
 sprite_frames = SubResource("SpriteFrames_cx86p")
-animation = &"boosting"
 
 [node name="VeryEfficent" type="CollisionShape2D" parent="." unique_id=1990933630]
 position = Vector2(3.9790388e-13, 219.99995)
