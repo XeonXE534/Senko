@@ -23,7 +23,7 @@ extends Line2D
 @onready var inner_line: Line2D = $InnerLine
 @onready var body: StaticBody2D = $StaticBody2D
 
-var _last_points := PackedVector2Array()
+var last_points := PackedVector2Array()
 
 func _ready() -> void:
 	_rebuild_inner()
@@ -36,12 +36,12 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if not Engine.is_editor_hint():
 		return
-	if points != _last_points:
+	if points != last_points:
 		_rebuild_inner()
 
 
 func _rebuild_inner() -> void:
-	_last_points = points
+	last_points = points
 	if inner_line == null:
 		return
 		

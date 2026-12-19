@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="256"
+   height="1024"
+   viewBox="0 0 67.73333 270.93332"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="checkpointv2A.svg"
+   inkscape:export-filename="checkpointv2A.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#000000"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#525252"
+     showguides="false"
+     inkscape:zoom="0.35355339"
+     inkscape:cx="-19.79899"
+     inkscape:cy="480.83261"
+     inkscape:window-width="797"
+     inkscape:window-height="735"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#Checkerboard"
+       preserveAspectRatio="none"
+       id="pattern3"
+       patternTransform="matrix(14.321,0,0,14.321,-14.840448,-57.315288)"
+       x="0"
+       y="-0.99900001" />
+    <pattern
+       inkscape:collect="always"
+       style="fill:#0052ff"
+       patternUnits="userSpaceOnUse"
+       width="2"
+       height="2"
+       patternTransform="translate(0,0) scale(10,10)"
+       id="Checkerboard"
+       inkscape:stockid="Checkerboard"
+       preserveAspectRatio="xMidYMid"
+       inkscape:isstock="true"
+       inkscape:label="Chequerboard">
+      <rect
+         style="stroke:none"
+         x="0"
+         y="0"
+         width="1"
+         height="1"
+         id="rect209" />
+      <rect
+         style="stroke:none"
+         x="1"
+         y="1"
+         width="1"
+         height="1"
+         id="rect211" />
+    </pattern>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath2">
+      <g
+         inkscape:label="Clip"
+         id="use2" />
+    </clipPath>
+    <filter
+       id="mask-powermask-path-effect4_inverse"
+       inkscape:label="filtermask-powermask-path-effect4"
+       style="color-interpolation-filters:sRGB"
+       height="100"
+       width="100"
+       x="-50"
+       y="-50">
+      <feColorMatrix
+         id="mask-powermask-path-effect4_primitive1"
+         values="1"
+         type="saturate"
+         result="fbSourceGraphic" />
+      <feColorMatrix
+         id="mask-powermask-path-effect4_primitive2"
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0 "
+         in="fbSourceGraphic" />
+    </filter>
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#Checkerboard-5"
+       preserveAspectRatio="none"
+       id="pattern3-7"
+       patternTransform="matrix(14.321,0,0,14.321,-14.840448,-57.31528)"
+       x="0"
+       y="-0.99900001" />
+    <pattern
+       inkscape:collect="always"
+       style="fill:#00ff0f"
+       patternUnits="userSpaceOnUse"
+       width="2"
+       height="2"
+       patternTransform="translate(0,0) scale(10,10)"
+       id="Checkerboard-5"
+       inkscape:stockid="Checkerboard"
+       preserveAspectRatio="xMidYMid"
+       inkscape:isstock="true"
+       inkscape:label="Chequerboard">
+      <rect
+         style="stroke:none"
+         x="0"
+         y="0"
+         width="1"
+         height="1"
+         id="rect209-3" />
+      <rect
+         style="stroke:none"
+         x="1"
+         y="1"
+         width="1"
+         height="1"
+         id="rect211-5" />
+    </pattern>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath8">
+      <path
+         id="path8"
+         style="fill-rule:evenodd;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:0.619904"
+         d="M -5.6885414,243.41666 H 74.347913 v 31.74999 H -5.6885414 Z M -5.2384825,-8.2319012 H 77.454709 V 28.624563 H -5.2384825 Z" />
+    </clipPath>
+  </defs>
+  <rect
+     style="fill:url(#pattern3);fill-rule:evenodd;stroke-width:4.02922;stroke-linecap:round;stroke-linejoin:round"
+     id="rect2"
+     width="67.73333"
+     height="271.99164"
+     x="0"
+     y="-1.0411353"
+     inkscape:label="checkerboard" />
+  <rect
+     style="fill:url(#pattern3-7);fill-rule:evenodd;stroke-width:4.02922;stroke-linecap:round;stroke-linejoin:round"
+     id="rect2-2"
+     width="67.73333"
+     height="271.99164"
+     x="0"
+     y="-1.0411353"
+     inkscape:label="checkerboard-top"
+     clip-path="url(#clipPath8)" />
+</svg>

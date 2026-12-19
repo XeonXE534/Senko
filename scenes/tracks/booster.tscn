@@ -2,10 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://dq5so7xd782fi" path="res://resources/sprites/track/booster.png" id="1_4kibg"]
 [ext_resource type="Script" uid="uid://c587gpfxnjo11" path="res://scripts/tracks/booster.gd" id="1_dtarh"]
-[ext_resource type="PackedScene" uid="uid://drft8y7ttmkot" path="res://scenes/utils/rotator.tscn" id="3_xt2e8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cjd87"]
-size = Vector2(130, 31.999994)
+size = Vector2(122.22223, 28.88889)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lrfog"]
 animations = [{
@@ -19,26 +18,23 @@ animations = [{
 }]
 
 [node name="booster" type="Node2D" unique_id=217253513]
-scale = Vector2(0.9, 0.9)
 script = ExtResource("1_dtarh")
-metadata/_edit_vertical_guides_ = [-70.0]
+metadata/_edit_vertical_guides_ = [-70.0, 55.0, -55.0]
 
 [node name="BoosterArea" type="Area2D" parent="." unique_id=1185943720]
 collision_layer = 16
 collision_mask = 17
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BoosterArea" unique_id=1937556362]
+position = Vector2(-2.6490954e-07, -4.967054e-07)
 shape = SubResource("RectangleShape2D_cjd87")
 
 [node name="Animation" type="AnimatedSprite2D" parent="." unique_id=2135964843]
 texture_filter = 2
 position = Vector2(8.97576e-06, 3.923429e-13)
 rotation = -1.5707964
-scale = Vector2(0.18037276, 0.18037273)
+scale = Vector2(0.12, 0.12)
 sprite_frames = SubResource("SpriteFrames_lrfog")
 flip_v = true
-
-[node name="Rotator" parent="." unique_id=485903267 instance=ExtResource("3_xt2e8")]
-direction = 3
 
 [connection signal="body_entered" from="BoosterArea" to="." method="_boostingAreaEntered"]

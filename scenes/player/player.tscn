@@ -29,7 +29,7 @@ animations = [{
 radius = 60.000008
 height = 600.00006
 
-[node name="Packet" type="CharacterBody2D" unique_id=946695477]
+[node name="Packet" type="CharacterBody2D" unique_id=946695477 groups=["Player"]]
 texture_filter = 2
 scale = Vector2(0.05, 0.05)
 collision_mask = 27
@@ -60,3 +60,8 @@ shape = SubResource("CapsuleShape2D_cx86p")
 [node name="DebugHud" parent="." unique_id=1755502290 instance=ExtResource("4_lvxji")]
 
 [node name="MainHUD" parent="." unique_id=225996949 instance=ExtResource("5_p47bc")]
+
+[node name="BoostTimer" type="Timer" parent="." unique_id=572817899]
+wait_time = 0.5
+
+[connection signal="timeout" from="BoostTimer" to="." method="_boosterTimerTimeout"]

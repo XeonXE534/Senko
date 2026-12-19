@@ -10,25 +10,25 @@
 size = Vector2(241.5, 272)
 
 [node name="TestStage" type="Node2D" unique_id=356844649]
+metadata/_edit_horizontal_guides_ = [-47.0, 92.0, 84.0]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1384057913]
-offset_left = -8045.0
-offset_top = -3708.0
-offset_right = 6353.0
-offset_bottom = 3511.0
+offset_left = -8042.0
+offset_top = -3670.0
+offset_right = 6356.0
+offset_bottom = 3549.0
 color = Color(0, 0, 0, 1)
 
-[node name="Checkpoints" parent="." unique_id=37354202 instance=ExtResource("3_6436y")]
-position = Vector2(370, -228.00002)
-
 [node name="Packet" parent="." unique_id=611502192 instance=ExtResource("1_4kwad")]
-position = Vector2(766, -221)
+position = Vector2(808, -225.99998)
 rotation = -1.5707964
+metadata/_edit_group_ = true
 
 [node name="Stage1" parent="." unique_id=1272227745 instance=ExtResource("3_igh58")]
 position = Vector2(225, -298)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=590948983]
+visible = false
 position = Vector2(-3, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=167355120]
@@ -36,17 +36,27 @@ position = Vector2(936, -241)
 shape = SubResource("RectangleShape2D_6436y")
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=462396743]
+visible = false
 position = Vector2(-1378, -607)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1229341825]
 position = Vector2(1455, 1152)
 shape = SubResource("RectangleShape2D_6436y")
 
-[node name="Finish" parent="." unique_id=312674192 instance=ExtResource("5_3vk7x")]
-position = Vector2(255, 579)
+[node name="Checkpoints2" parent="." unique_id=1531935626 instance=ExtResource("3_6436y")]
+position = Vector2(576, 30.999985)
+rotation = 1.5707964
 
-[node name="booster" parent="." unique_id=217253513 instance=ExtResource("4_6436y")]
-position = Vector2(417, 23.000002)
+[node name="Checkpoints" parent="." unique_id=37354202 instance=ExtResource("3_6436y")]
+position = Vector2(370, -227.00002)
+
+[node name="Finish" parent="." unique_id=312674192 instance=ExtResource("5_3vk7x")]
+position = Vector2(265, 572.5)
 
 [node name="booster2" parent="." unique_id=904098036 instance=ExtResource("4_6436y")]
-position = Vector2(657.00006, 24.000004)
+position = Vector2(681.00006, 575)
+rotation = 1.5707964
+
+[node name="booster" parent="." unique_id=217253513 instance=ExtResource("4_6436y")]
+position = Vector2(349, 24)
+rotation = -1.5707964

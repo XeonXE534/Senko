@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bxvtiu6ft075l" path="res://scripts/tracks/checkpoints.gd" id="1_neds0"]
 [ext_resource type="Texture2D" uid="uid://rnwoi7mj2xvy" path="res://resources/sprites/track/checkpointv2B.png" id="1_ylvrl"]
-[ext_resource type="Texture2D" uid="uid://biexg7bp8t8qa" path="res://resources/sprites/track/checkpointv2.png" id="2_ylvrl"]
+[ext_resource type="Texture2D" path="res://resources/sprites/track/checkpointv2.png" id="2_ylvrl"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b24w8"]
-size = Vector2(130, 31.999994)
+size = Vector2(128.8889, 31.111107)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ewyd8"]
 animations = [{
@@ -29,7 +29,6 @@ animations = [{
 [node name="Checkpoints" type="Node2D" unique_id=1531935626]
 texture_filter = 2
 rotation = -1.5707964
-scale = Vector2(0.9, 0.9)
 script = ExtResource("1_neds0")
 
 [node name="CheckpointArea" type="Area2D" parent="." unique_id=808967451]
@@ -37,13 +36,14 @@ collision_layer = 8
 collision_mask = 9
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CheckpointArea" unique_id=1732058757]
+position = Vector2(3.7087336e-06, 4.084077e-08)
 shape = SubResource("RectangleShape2D_b24w8")
 
 [node name="Animation" type="AnimatedSprite2D" parent="." unique_id=2516152]
 texture_filter = 2
 position = Vector2(8.97576e-06, 3.923429e-13)
 rotation = -1.5707964
-scale = Vector2(0.18037276, 0.18037273)
+scale = Vector2(0.12647448, 0.12647448)
 sprite_frames = SubResource("SpriteFrames_ewyd8")
 animation = &"claimed"
 flip_v = true
