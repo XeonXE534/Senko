@@ -3,9 +3,8 @@
 [ext_resource type="Shader" uid="uid://nhwscm444lmb" path="res://resources/shaders/motionblur.gdshader" id="1_u421f"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_cx86p"]
+render_priority = 0
 shader = ExtResource("1_u421f")
-shader_parameter/linear_velocity = Vector2(0, 0)
-shader_parameter/iterations = 8
 
 [node name="motionblur" type="CanvasLayer" unique_id=1202981115]
 
