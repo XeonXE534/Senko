@@ -7,9 +7,6 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b24w8"]
 size = Vector2(130, 31.999994)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ylvrl"]
-size = Vector2(9.673187, 36.601303)
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_ewyd8"]
 animations = [{
 "frames": [{
@@ -36,25 +33,11 @@ scale = Vector2(0.9, 0.9)
 script = ExtResource("1_neds0")
 
 [node name="CheckpointArea" type="Area2D" parent="." unique_id=808967451]
-collision_layer = 9
+collision_layer = 8
 collision_mask = 9
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CheckpointArea" unique_id=1732058757]
 shape = SubResource("RectangleShape2D_b24w8")
-
-[node name="BorderCol" type="StaticBody2D" parent="." unique_id=1853135076]
-collision_layer = 4607
-collision_mask = 4607
-
-[node name="BorderL" type="CollisionShape2D" parent="BorderCol" unique_id=688147925]
-position = Vector2(70.71896, 0.5228821)
-scale = Vector2(1.0000004, 1.0000004)
-shape = SubResource("RectangleShape2D_ylvrl")
-
-[node name="BorderR" type="CollisionShape2D" parent="BorderCol" unique_id=1606602772]
-position = Vector2(-71.76471, -3.4570694e-06)
-scale = Vector2(1.0000001, 1.0000001)
-shape = SubResource("RectangleShape2D_ylvrl")
 
 [node name="Animation" type="AnimatedSprite2D" parent="." unique_id=2516152]
 texture_filter = 2

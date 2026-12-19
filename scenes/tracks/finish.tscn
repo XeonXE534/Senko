@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dlms4qbfvkfcn"]
+
+[ext_resource type="Texture2D" uid="uid://dmg33hm17ilf3" path="res://resources/sprites/track/finish.png" id="1_m2id6"]
+[ext_resource type="Script" uid="uid://dhipq7nkhoyb5" path="res://scripts/tracks/finish.gd" id="1_mfwu0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mfwu0"]
+size = Vector2(130, 31.999994)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t3hrb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_m2id6")
+}],
+"loop": 1,
+"name": &"claimed",
+"speed": 5.0
+}]
+
+[node name="Finish" type="Node2D" unique_id=312674192]
+rotation = 1.5707964
+scale = Vector2(0.9, 0.9)
+script = ExtResource("1_mfwu0")
+
+[node name="FinishArea" type="Area2D" parent="." unique_id=960639006]
+collision_layer = 8
+collision_mask = 9
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FinishArea" unique_id=1404837204]
+shape = SubResource("RectangleShape2D_mfwu0")
+
+[node name="Animation" type="AnimatedSprite2D" parent="." unique_id=741536472]
+texture_filter = 2
+position = Vector2(8.97576e-06, 3.923429e-13)
+rotation = -1.5707964
+scale = Vector2(0.18037276, 0.18037273)
+sprite_frames = SubResource("SpriteFrames_t3hrb")
+animation = &"claimed"
+flip_v = true
+
+[connection signal="body_entered" from="FinishArea" to="." method="_finishReached"]

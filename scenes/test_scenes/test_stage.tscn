@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bxloc4lefcb21" path="res://scenes/tracks/checkpoints.tscn" id="3_6436y"]
 [ext_resource type="PackedScene" uid="uid://8hfbwogns7y5" path="res://scenes/test_scenes/testpart1.tscn" id="3_igh58"]
 [ext_resource type="PackedScene" uid="uid://mktiv57hqt78" path="res://scenes/tracks/booster.tscn" id="4_6436y"]
+[ext_resource type="PackedScene" uid="uid://dlms4qbfvkfcn" path="res://scenes/tracks/finish.tscn" id="5_3vk7x"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6436y"]
 size = Vector2(241.5, 272)
@@ -28,6 +29,7 @@ rotation = -1.5707964
 position = Vector2(225, -298)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=590948983]
+position = Vector2(-3, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=167355120]
 position = Vector2(936, -241)
@@ -40,5 +42,11 @@ position = Vector2(-1378, -607)
 position = Vector2(1455, 1152)
 shape = SubResource("RectangleShape2D_6436y")
 
+[node name="Finish" parent="." unique_id=312674192 instance=ExtResource("5_3vk7x")]
+position = Vector2(255, 579)
+
 [node name="booster" parent="." unique_id=217253513 instance=ExtResource("4_6436y")]
-position = Vector2(339, 24)
+position = Vector2(417, 23.000002)
+
+[node name="booster2" parent="." unique_id=904098036 instance=ExtResource("4_6436y")]
+position = Vector2(657.00006, 24.000004)

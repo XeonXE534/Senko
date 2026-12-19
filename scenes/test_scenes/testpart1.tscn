@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://8hfbwogns7y5"]
 
-[ext_resource type="Script" uid="uid://cv3cov8ikjeh3" path="res://scripts/tracks/track_builder.gd" id="2_um3sh"]
+[ext_resource type="Script" uid="uid://cv3cov8ikjeh3" path="res://scripts/utils/track_builder.gd" id="2_um3sh"]
 
 [node name="Stage1" type="Node2D" unique_id=89251107]
 

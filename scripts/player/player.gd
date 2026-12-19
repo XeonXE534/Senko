@@ -9,7 +9,6 @@ func _ready() -> void:
 	wall_min_slide_angle = 0.0
 
 	_hud.CountDownElapsed.connect(_startRace)
-	#Checkpoint.connect(_checkpointReached)
 	print_debug("Player Ready")
 
 func _physics_process(delta: float) -> void:
@@ -26,7 +25,7 @@ func _startRace(yes: bool):
 	if yes:
 		_start_race = true
 
-func _checkpoint():
+func Checkpoint():
 	print("CUDCHUHUHUFHUHIFIFHIFHHSIFHFISF")
 
 func _handleCamera(delta: float) -> void:
@@ -35,6 +34,7 @@ func _handleCamera(delta: float) -> void:
 	_camera.zoom = _camera.zoom.lerp(Vector2.ONE * target_zoom, 12.0 * delta)
 
 	_camera.offset = _camera.offset.lerp(velocity * 0.15, 4.0 * delta)
+
 
 func _handleMovement(delta: float) -> void:
 	if _start_race:
@@ -60,10 +60,11 @@ func _handleMovement(delta: float) -> void:
 		else:
 			velocity = velocity.move_toward(Vector2.ZERO, Globals.Player["Drag"] * delta)	
 
-func _boost():
+func Boost():
 	velocity += velocity.normalized() * Globals.Player["Booster"]
 
-var _hug_side := 0.0                 # committed turn direction, +1 right, -1 left, 0 none
+# A steaming pile of fucking shit slop code. works for now. will be rewritten later.
+var _hug_side := 0.0
 func _handleWallCollisions(_pre_velocity: Vector2, delta: float) -> void:
 	if get_slide_collision_count() == 0:
 		_hug_side = 0.0
@@ -108,3 +109,10 @@ func GetReal() -> float:
 
 func GetDirection() -> float:
 	return rotation
+
+
+func Finish():
+	print("FINISHED")
+	velocity = lerp(velocity, Vector2.ZERO, 0.9)
+	_start_race = false
+	_hud.Finished()

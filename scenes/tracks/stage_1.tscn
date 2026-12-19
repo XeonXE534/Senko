@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dmdkexl3v4bkm"]
 
-[ext_resource type="Script" uid="uid://cv3cov8ikjeh3" path="res://scripts/tracks/track_builder.gd" id="1_7fxs3"]
+[ext_resource type="Script" uid="uid://cv3cov8ikjeh3" path="res://scripts/utils/track_builder.gd" id="1_7fxs3"]
 [ext_resource type="Shader" uid="uid://bpthte6w6ihlc" path="res://resources/shaders/track_glow.gdshader" id="1_rashe"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_rashe"]

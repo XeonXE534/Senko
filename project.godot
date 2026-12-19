@@ -30,6 +30,10 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/main_scene="uid://dshe5crtee8wj"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/direction/plugin.cfg")
+
 [gui]
 
 theme/default_font_multichannel_signed_distance_field=true

@@ -7,6 +7,7 @@ extends CanvasLayer
 
 var _elapsed_time: float = 0.0
 var _countdown_elapsed: bool = false
+var not_finished: bool = true
 
 signal CountDownElapsed(yes: bool)
 
@@ -14,13 +15,16 @@ func _ready() -> void:
 	_countdownClock()
 	
 func _process(delta: float) -> void:
-	if _countdown_elapsed:
+	if _countdown_elapsed and not_finished:
 		_elapsed_time += delta
 		var time = _formatTime(_elapsed_time)
 		_timer.text = time
 
 		if _player:
 			_speed.text = "Speed: %0d" % roundf(_player.GetSpeed())
+
+func Finished():
+	not_finished = false
 
 func _countdownClock():
 	_anim.play("wait")

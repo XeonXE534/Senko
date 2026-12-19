@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://drft8y7ttmkot"]
+
+[ext_resource type="Script" uid="uid://dagnvogo22gx4" path="res://scripts/utils/rotator.gd" id="1_d8ujw"]
+
+[node name="Rotator" type="Node2D" unique_id=485903267]
+script = ExtResource("1_d8ujw")
